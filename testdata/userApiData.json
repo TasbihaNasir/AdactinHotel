@@ -1,0 +1,44 @@
+{
+  "baseURL": "https://api-testing-postman.vercel.app/api/v1/users/",
+
+  "User": {
+    "fullname": "Haristester",
+    "email": "haristester@example.com",
+    "username": "haristester",
+    "password": "Password123!"
+  },
+
+  "GetUsers": {
+    "endpoint": "all-users",
+    "ExpectedStatus": 200,
+    "ExpectedHeader": "application/json",
+    "MaxTime": 10000
+  },
+
+  "Register": {
+    "endpoint": "register",
+    "ExpectedStatus": 201,
+    "ExpectedMsg": "User registered Successfully"
+  },
+
+  "Login": {
+    "endpoint": "login",
+    "WrongPassword": "wrongpass123",
+    "ExpectedStatus": 401,
+    "ExpectedMsg": "Password is incorrect"
+  },
+
+  "Update": {
+    "endpoint": "replace-account",
+    "fullname": "Updated User",
+    "email": "updateduser@example.com",
+    "username": "updateduser",
+    "ExpectedStatus": 200
+  },
+
+  "Delete": {
+    "endpoint": "delete-account",
+    "ExpectedStatus": 200,
+    "ExpectedMsg": "User account deleted successfully"
+  }
+}

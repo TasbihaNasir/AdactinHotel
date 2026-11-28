@@ -1,0 +1,39 @@
+{
+  "ValidBooking": [
+    {
+      "first": "Ali",
+      "last": "Khan",
+      "address": "Karachi Pakistan",
+      "cc": "1234567812345678",
+      "type": "VISA",
+      "month": "12",
+      "year": "2030",
+      "cvv": "123"
+    }],
+
+  "InvalidBooking": [
+    {
+      "case": "without personal details",
+      "first": "",
+      "last": "",
+      "address": "",
+      "cc": "1234567812345678",
+      "type": "VISA",
+      "month": "12",
+      "year": "2030",
+      "cvv": "123",
+      "ExpectedMsg": "Please Enter your First Name"
+    },
+    {
+      "case": "with invalid card number",
+      "first": "Ali",
+      "last": "Khan",
+      "address": "Karachi Pakistan",
+      "cc": "1234",
+      "type": "VISA",
+      "month": "12",
+      "year": "2030",
+      "cvv": "12",
+      "ExpectedMsg": "Please Enter your 16 Digit Credit Card Number"
+    }]
+}

@@ -1,0 +1,50 @@
+{
+  "baseURL": "https://adactinhotelapp.com/",
+
+  "LoginPage": {
+    "endpoint": "",
+    "ExpectedStatus": 200,
+    "ExpectedHeader": "text/html",
+    "MaxTime": 10000,
+    "ExpectedText": "Adactin"
+  },
+
+  "ValidLogin": {
+    "endpoint": "",
+    "payload": {
+      "username": "haristester01",
+      "password": "haristester01",
+      "login": "Login"
+    },
+    "ExpectedStatus": 200,
+    "ExpectedURL": "SearchHotel.php",
+    "ExpectedText": "Welcome to Adactin Group of Hotels"
+  },
+
+  "InvalidLogin": {
+    "endpoint": "",
+    "payload": {
+      "username": "haristester012",
+      "password": "haristester01",
+      "login": "Login"
+    },
+    "ExpectedStatus": 200,
+    "ExpectedText": "Invalid Login details"
+  },
+
+  "WithoutLogin": {
+    "endpoint": "SearchHotel.php",
+    "ExpectedStatus": 200,
+    "ExpectedURL": "index.php",
+    "ExpectedText": "login_form"
+  },
+
+  "PutDelete": {
+    "endpoint": "",
+    "payload": {
+      "username": "haristester01"
+    },
+    "ExpectedStatus": 200,
+    "ExpectedText": "login_form"
+  }
+}

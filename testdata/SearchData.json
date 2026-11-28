@@ -1,0 +1,40 @@
+﻿{
+  "ValidSearch": [
+    {
+      "location": "Sydney",
+      "hotel": "Hotel Creek",
+      "roomType": "Standard",
+      "rooms": "1",
+      "checkIn": "15/12/2026",
+      "checkOut": "17/12/2026",
+      "adults": "1",
+      "children": "0",
+      "ExpectedTitle": "Select Hotel"
+    }],
+
+  "InvalidSearch": [
+    {
+      "case": "without location",
+      "location": "",
+      "hotel": "Hotel Creek",
+      "roomType": "Standard",
+      "rooms": "1",
+      "checkIn": "15/12/2026",
+      "checkOut": "17/12/2026",
+      "adults": "1",
+      "children": "0",
+      "ExpectedMsg": "Please Select a Location"
+    },
+    {
+      "case": "with check-out before check-in",
+      "location": "Sydney",
+      "hotel": "Hotel Creek",
+      "roomType": "Standard",
+      "rooms": "1",
+      "checkIn": "17/12/2026",
+      "checkOut": "15/12/2026",
+      "adults": "1",
+      "children": "0",
+      "ExpectedMsg": "Check-In Date shall be before than Check-Out Date"
+    }]
+}

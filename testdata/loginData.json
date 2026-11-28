@@ -1,0 +1,20 @@
+{
+    "ValidUser": [
+     {
+        "username":"haristester01",
+        "password":"haristester01",
+        "ExpectedMsg":"Welcome to Adactin Group of Hotels"
+     }],
+     
+     "InvalidUser":[ 
+     {
+        "username":"haristester012",
+        "password":"haristester01",
+        "ExpectedMsg":"Invalid Login details"
+     },
+     {
+        "username":"haristester01",
+        "password":"wrongpass123",
+        "ExpectedMsg":"Invalid Login details"
+     }]
+}
